@@ -1,0 +1,17 @@
+# Core web app & visualization
+streamlit
+altair
+plotly
+numpy
+pandas
+
+# Model loading & inference
+scikit-learn
+joblib
+
+# Timezone handling for SQLite tracking logs
+pytz
+
+# Notebook / data preprocessing & visualization
+seaborn
+neattext
